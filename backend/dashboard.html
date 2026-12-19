@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AccessBridge AI · Execution dashboard</title>
+<style>
+:root{--ink:#14302c;--muted:#4f6662;--accent:#0f6b60;--line:#d6e2de;--bg:#f4f7f6;font:15px/1.5 system-ui,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0}header{background:#fff;border-bottom:1px solid var(--line);padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:19px;margin:0}h2{font-size:16px;margin:0 0 10px}main{display:grid;grid-template-columns:340px 1fr;gap:14px;padding:14px 22px;max-width:1500px;margin:auto}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+label{font-weight:650;display:block;margin:6px 0 4px}input,button,select{font:inherit}input{border:1px solid #8fa8a0;border-radius:8px;padding:7px;width:100%}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer;font-weight:600}button.secondary{background:#e3f1ec;color:#174f47}
+:focus-visible{outline:3px solid #b35c00;outline-offset:2px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}.stat b{display:block;font-size:22px}
+ul{list-style:none;padding:0;margin:0}li.t{border-bottom:1px solid var(--line);padding:8px 0}li.t button{background:none;color:var(--accent);padding:0;text-align:left;font-weight:600}
+.small{font-size:12px}.muted{color:var(--muted)}.mono{font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.runs button{display:block;width:100%;text-align:left;background:#f2f6f4;color:var(--ink);margin:4px 0;font-weight:500}.runs button[aria-current=true]{outline:2px solid var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+td pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;max-height:220px;overflow:auto;font-size:12px}
+.k-llm_call,.k-llm_response{border-left:4px solid #5b7fd6}.k-tool_call,.k-tool_result{border-left:4px solid var(--accent)}.k-error,.k-run_failed{border-left:4px solid #a12a2a}.k-recovery{border-left:4px solid #d08a00}.k-final_answer{border-left:4px solid #1d6b35}
+.answer{white-space:pre-wrap;background:#f7faf9;border:1px solid var(--line);border-radius:8px;padding:10px}
+</style>
+</head>
+<body>
+<header><div><h1>AccessBridge AI · Execution dashboard</h1><p class="small muted">Local store shared with the Chrome side panel and the CLI. Analytics come only from recorded runs.</p></div>
+<div class="row"><label for="token" class="small" style="margin:0">Token</label><input id="token" type="password" style="width:240px" autocomplete="off"><button id="load">Load</button></div></header>
+<p id="notice" role="status" class="small" style="padding:0 22px"></p>
+<div style="padding:0 22px;max-width:1500px;margin:auto"><div id="stats" class="stats" aria-label="Analytics"></div></div>
+<main>
+  <section class="card" aria-labelledby="h-threads"><h2 id="h-threads">Conversations</h2>
+    <label for="q">Search (thread ID, run ID, question, site)</label><div class="row"><input id="q" type="search"><button id="go" class="secondary">Search</button></div>
+    <ul id="threads" style="margin-top:8px"></ul></section>
+  <section class="card" aria-labelledby="h-run"><div class="row" style="justify-content:space-between"><h2 id="h-run">Run</h2>
+    <div class="row"><button id="refresh" class="secondary">Refresh</button><button class="secondary" data-f="json">JSON</button><button class="secondary" data-f="events_csv">Events CSV</button><button class="secondary" data-f="csv">Findings CSV</button><button class="secondary" data-f="md">Markdown log</button><button class="secondary" data-f="html">Report / PDF</button></div></div>
+    <div id="runs" class="runs"></div><p id="summary" class="small mono"></p><h3>Final response</h3><div id="answer" class="answer">Select a run.</div>
+    <h3>Execution steps</h3><table><thead><tr><th scope="col">Step ID</th><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Details</th></tr></thead><tbody id="events"></tbody></table></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);let run=null,timer=null;
+$('token').value=sessionStorage.getItem('abToken')||'';
+async function api(p){const r=await fetch(p,{headers:{'X-AccessBridge-Token':$('token').value}});if(!r.ok)throw Error((await r.text()).slice(0,200));return r}
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+async function stats(){const s=await(await api('/stats')).json();const cards=[['Conversations',s.threads],['Runs',s.runs],['Completed',s.by_status.completed||0],['Failed',s.by_status.failed||0],['Completion rate',s.completion_rate!=null?Math.round(s.completion_rate*100)+'%':'—'],['Avg duration (s)',s.avg_completed_duration_s??'—'],['Avg LLM calls',s.avg_llm_calls??'—'],['Avg tool calls',s.avg_tool_calls??'—']];
+$('stats').replaceChildren(...cards.map(([l,v])=>{const d=el('div','stat');d.append(el('b',null,String(v)),el('span','small muted',l));return d}),...Object.entries(s.tool_usage).map(([n,t])=>{const d=el('div','stat');d.append(el('b',null,String(t.calls)),el('span','small muted',n+(t.errors?` (${t.errors} errors)`:'')));return d}))}
+async function threads(){const q=$('q').value.trim();const ts=await(await api('/threads'+(q?'?q='+encodeURIComponent(q):''))).json();
+$('threads').replaceChildren(...ts.map(t=>{const li=el('li','t');const b=el('button',null,t.first_question||'(no question)');b.onclick=()=>runs(t.thread_id);li.append(b,el('div','small mono muted',`${t.thread_id} · ${t.runs} run(s) · ${t.last_status||''}`));return li}));if(!ts.length)$('threads').append(el('li','muted','No conversations.'))}
+async function runs(tid){const rs=await(await api('/threads/'+tid)).json();$('runs').replaceChildren(...rs.map(r=>{const b=el('button',null,`${r.status} · ${r.mode} · ${r.model||''} · ${r.question}`);b.title=r.run_id;b.onclick=()=>{[...$('runs').children].forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','true');show(r.run_id)};return b}));if(rs.length)$('runs').lastChild.click()}
+async function show(id){run=id;clearTimeout(timer);const r=await(await api('/runs/'+id)).json();
+$('summary').textContent=`Thread ${r.thread_id} · Run ${r.run_id} · ${r.status} · ${r.mode} · ${r.model} · ${r.llm_calls||0} LLM calls · ${r.tool_calls||0} tool results · ${r.duration_ms?(r.duration_ms/1000).toFixed(1)+'s':''}`;
+$('answer').textContent=r.answer||'(running…)';
+$('events').replaceChildren(...r.events.map(e=>{const tr=el('tr','k-'+e.kind);const pre=el('pre',null,JSON.stringify(e.data,null,2));const td=el('td');const d=el('details');d.append(el('summary',null,brief(e)),pre);td.append(d);tr.append(el('td','mono small',e.step_id),el('td','small',e.time.slice(11,23)+(e.duration_ms?` (${e.duration_ms} ms)`:'')),el('td',null,e.kind),td);return tr}));
+if(['queued','running'].includes(r.status))timer=setTimeout(()=>show(id),1500)}
+function brief(e){const d=e.data;if(e.kind==='llm_response')return d.tool_calls.length?'→ '+d.tool_calls.map(c=>c.name+JSON.stringify(c.arguments||{})).join(', '):'text: '+(d.content||'(empty)').slice(0,90);if(e.kind==='tool_call')return d.tool+' '+JSON.stringify(d.original_arguments)+' → '+JSON.stringify(d.normalized_arguments);if(e.kind==='tool_result')return d.tool+' → '+d.result.status;if(e.kind==='llm_call')return `call #${d.llm_call} · ${d.message_count} messages · ${d.phase}`;return JSON.stringify(d).slice(0,100)}
+function safe(f){return async()=>{try{sessionStorage.setItem('abToken',$('token').value);await f();$('notice').textContent=''}catch(e){$('notice').textContent='Error: '+e.message}}}
+$('load').onclick=safe(async()=>{await stats();await threads()});$('go').onclick=safe(threads);$('q').onkeydown=e=>{if(e.key==='Enter')safe(threads)()};$('refresh').onclick=safe(async()=>{await stats();if(run)await show(run)});
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=safe(async()=>{if(!run)throw Error('Select a run first');const f=b.dataset.f;const r=await api(f==='json'?'/runs/'+run:`/runs/${run}/report?format=${f}`);const blob=await r.blob();const u=URL.createObjectURL(blob);if(f==='html'){window.open(u)}else{const a=Object.assign(document.createElement('a'),{href:u,download:run+({json:'.json',events_csv:'-events.csv',csv:'-findings.csv',md:'.md'})[f]});a.click()}setTimeout(()=>URL.revokeObjectURL(u),5000)}));
+if($('token').value)$('load').click();
+</script>
+</body>
+</html>

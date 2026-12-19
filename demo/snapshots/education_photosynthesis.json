@@ -1,0 +1,3494 @@
+{
+ "origin": "https://en.wikipedia.org",
+ "title": "Photosynthesis - Wikipedia",
+ "controls": [
+  {
+   "id": "C1",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Jump to content",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C2",
+   "selector": "#vector-main-menu-dropdown-checkbox",
+   "tag": "input",
+   "type": "checkbox",
+   "label": "Main menu",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "button",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C3",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C4",
+   "selector": "#searchInput",
+   "tag": "input",
+   "type": "search",
+   "label": "Search Wikipedia",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "off",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C5",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Search",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C6",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Donate",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C7",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Create account",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C8",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Log in",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C9",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Hide Contents",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C10",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "(Top)",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C11",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "1 Overview",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C12",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "2 Photosynthetic membranes and organelles",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C13",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3 Light-dependent reactions",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C14",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Toggle Light-dependent reactions subsection",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C15",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "4 Light-independent reactions",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C16",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Toggle Light-independent reactions subsection",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C17",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "5 Order and kinetics",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C18",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "6 Efficiency",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C19",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "7 Evolution",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C20",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Toggle Evolution subsection",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C21",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "8 Experimental history",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C22",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Toggle Experimental history subsection",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C23",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "9 Factors",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C24",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Toggle Factors subsection",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C25",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "10 See also",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C26",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "11 Notes",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C27",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "12 References",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C28",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "13 Further reading",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C29",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Toggle Further reading subsection",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C30",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "14 External links",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C31",
+   "selector": "#p-lang-btn-checkbox",
+   "tag": "input",
+   "type": "checkbox",
+   "label": "160 languages",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "button",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C32",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Article",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C33",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Talk",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C34",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Read",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C35",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "View source",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C36",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "View history",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C37",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Save",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C38",
+   "selector": "#vector-page-tools-dropdown-checkbox",
+   "tag": "input",
+   "type": "checkbox",
+   "label": "Tools",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "button",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C39",
+   "selector": "button",
+   "tag": "button",
+   "type": "",
+   "label": "Hide Appearance",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C40",
+   "selector": "#skin-client-pref-vector-feature-custom-font-size-value-0",
+   "tag": "input",
+   "type": "radio",
+   "label": "Small",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C41",
+   "selector": "#skin-client-pref-vector-feature-custom-font-size-value-1",
+   "tag": "input",
+   "type": "radio",
+   "label": "Standard",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C42",
+   "selector": "#skin-client-pref-vector-feature-custom-font-size-value-2",
+   "tag": "input",
+   "type": "radio",
+   "label": "Large",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C43",
+   "selector": "#skin-client-pref-vector-feature-limited-width-value-1",
+   "tag": "input",
+   "type": "radio",
+   "label": "Standard",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C44",
+   "selector": "#skin-client-pref-vector-feature-limited-width-value-0",
+   "tag": "input",
+   "type": "radio",
+   "label": "Wide",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C45",
+   "selector": "#skin-client-pref-skin-theme-value-os",
+   "tag": "input",
+   "type": "radio",
+   "label": "Automatic",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C46",
+   "selector": "#skin-client-pref-skin-theme-value-day",
+   "tag": "input",
+   "type": "radio",
+   "label": "Light",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C47",
+   "selector": "#skin-client-pref-skin-theme-value-night",
+   "tag": "input",
+   "type": "radio",
+   "label": "Dark",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C48",
+   "selector": "#mwDow",
+   "tag": "a",
+   "type": "",
+   "label": "This article is semi-protected due to vandalism",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C49",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Photosynthesis (disambiguation)",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C50",
+   "selector": "#mwCg",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C51",
+   "selector": "#mwDQ",
+   "tag": "a",
+   "type": "",
+   "label": "carbohydrates",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C52",
+   "selector": "#mwDw",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C53",
+   "selector": "#mwEg",
+   "tag": "a",
+   "type": "",
+   "label": "phytoplankton",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C54",
+   "selector": "#mwEw",
+   "tag": "a",
+   "type": "",
+   "label": "vegetation",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C55",
+   "selector": "#mwFg",
+   "tag": "a",
+   "type": "",
+   "label": "[note 1]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C56",
+   "selector": "#mwGg",
+   "tag": "a",
+   "type": "",
+   "label": "system",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C57",
+   "selector": "#mwGw",
+   "tag": "a",
+   "type": "",
+   "label": "biological processes",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C58",
+   "selector": "#mwHA",
+   "tag": "a",
+   "type": "",
+   "label": "photopigment",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C59",
+   "selector": "#mwHQ",
+   "tag": "a",
+   "type": "",
+   "label": "autotrophic",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C60",
+   "selector": "#mwHg",
+   "tag": "a",
+   "type": "",
+   "label": "organisms",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C61",
+   "selector": "#mwHw",
+   "tag": "a",
+   "type": "",
+   "label": "plants",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C62",
+   "selector": "#mwIA",
+   "tag": "a",
+   "type": "",
+   "label": "algae",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C63",
+   "selector": "#mwIQ",
+   "tag": "a",
+   "type": "",
+   "label": "cyanobacteria",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C64",
+   "selector": "#mwIg",
+   "tag": "a",
+   "type": "",
+   "label": "light energy",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C65",
+   "selector": "#mwIw",
+   "tag": "a",
+   "type": "",
+   "label": "sunlight",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C66",
+   "selector": "#mwJA",
+   "tag": "a",
+   "type": "",
+   "label": "chemical energy",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C67",
+   "selector": "#mwJQ",
+   "tag": "a",
+   "type": "",
+   "label": "metabolism",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C68",
+   "selector": "#mwKA",
+   "tag": "a",
+   "type": "",
+   "label": "oxygen",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C69",
+   "selector": "#mwKQ",
+   "tag": "a",
+   "type": "",
+   "label": "byproduct",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C70",
+   "selector": "#mwKg",
+   "tag": "a",
+   "type": "",
+   "label": "water splitting",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C71",
+   "selector": "#mwKw",
+   "tag": "a",
+   "type": "",
+   "label": "bonds",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C72",
+   "selector": "#mwLA",
+   "tag": "a",
+   "type": "",
+   "label": "organic compounds",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C73",
+   "selector": "#mwLQ",
+   "tag": "a",
+   "type": "",
+   "label": "compounds",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C74",
+   "selector": "#mwLg",
+   "tag": "a",
+   "type": "",
+   "label": "carbon",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C75",
+   "selector": "#mwLw",
+   "tag": "a",
+   "type": "",
+   "label": "carbohydrates",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C76",
+   "selector": "#mwMA",
+   "tag": "a",
+   "type": "",
+   "label": "sugars",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C77",
+   "selector": "#mwMQ",
+   "tag": "a",
+   "type": "",
+   "label": "glucose",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C78",
+   "selector": "#mwMg",
+   "tag": "a",
+   "type": "",
+   "label": "fructose",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C79",
+   "selector": "#mwMw",
+   "tag": "a",
+   "type": "",
+   "label": "sucrose",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C80",
+   "selector": "#mwNA",
+   "tag": "a",
+   "type": "",
+   "label": "starches",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C81",
+   "selector": "#mwNQ",
+   "tag": "a",
+   "type": "",
+   "label": "phytoglycogen",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C82",
+   "selector": "#mwNg",
+   "tag": "a",
+   "type": "",
+   "label": "cellulose",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C83",
+   "selector": "#mwNw",
+   "tag": "a",
+   "type": "",
+   "label": "cellular respiration",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C84",
+   "selector": "#mwOA",
+   "tag": "a",
+   "type": "",
+   "label": "oxygen content",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C85",
+   "selector": "#mwOQ",
+   "tag": "a",
+   "type": "",
+   "label": "Earth's atmosphere",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C86",
+   "selector": "#mwOg",
+   "tag": "a",
+   "type": "",
+   "label": "biological energy",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C87",
+   "selector": "#mwOw",
+   "tag": "a",
+   "type": "",
+   "label": "complex life",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C88",
+   "selector": "#mwPA",
+   "tag": "a",
+   "type": "",
+   "label": "Earth",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C89",
+   "selector": "#mwPQ",
+   "tag": "a",
+   "type": "",
+   "label": "[2]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C90",
+   "selector": "#mwQg",
+   "tag": "a",
+   "type": "",
+   "label": "anoxygenic photosynthesis",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C91",
+   "selector": "#mwQw",
+   "tag": "a",
+   "type": "",
+   "label": "bacteria",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C92",
+   "selector": "#mwRA",
+   "tag": "a",
+   "type": "",
+   "label": "purple bacteria",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C93",
+   "selector": "#mwRQ",
+   "tag": "a",
+   "type": "",
+   "label": "bacteriochlorophyll",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C94",
+   "selector": "#mwRg",
+   "tag": "a",
+   "type": "",
+   "label": "hydrogen sulfide",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C95",
+   "selector": "#mwRw",
+   "tag": "a",
+   "type": "",
+   "label": "reductant",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C96",
+   "selector": "#mwSA",
+   "tag": "a",
+   "type": "",
+   "label": "water",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C97",
+   "selector": "#mwSQ",
+   "tag": "a",
+   "type": "",
+   "label": "sulfur",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C98",
+   "selector": "#mwSg",
+   "tag": "a",
+   "type": "",
+   "label": "euxinic",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C99",
+   "selector": "#mwSw",
+   "tag": "a",
+   "type": "",
+   "label": "Canfield oceans",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C100",
+   "selector": "#mwTA",
+   "tag": "a",
+   "type": "",
+   "label": "Boring Billion",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C101",
+   "selector": "#mwTQ",
+   "tag": "a",
+   "type": "",
+   "label": "[3]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C102",
+   "selector": "#mwUQ",
+   "tag": "a",
+   "type": "",
+   "label": "[4]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C103",
+   "selector": "#mwVQ",
+   "tag": "a",
+   "type": "",
+   "label": "Archaea",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C104",
+   "selector": "#mwVw",
+   "tag": "a",
+   "type": "",
+   "label": "Halobacterium",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C105",
+   "selector": "#mwWA",
+   "tag": "a",
+   "type": "",
+   "label": "carbon-fixing",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C106",
+   "selector": "#mwWQ",
+   "tag": "a",
+   "type": "",
+   "label": "retinal",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C107",
+   "selector": "#mwWg",
+   "tag": "a",
+   "type": "",
+   "label": "microbial rhodopsin",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C108",
+   "selector": "#mwWw",
+   "tag": "a",
+   "type": "",
+   "label": "derivatives",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C109",
+   "selector": "#mwXA",
+   "tag": "a",
+   "type": "",
+   "label": "hydron",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C110",
+   "selector": "#mwXQ",
+   "tag": "a",
+   "type": "",
+   "label": "gradient",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C111",
+   "selector": "#mwXg",
+   "tag": "a",
+   "type": "",
+   "label": "cell membrane",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C112",
+   "selector": "#mwXw",
+   "tag": "a",
+   "type": "",
+   "label": "ion movement",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C113",
+   "selector": "#mwYA",
+   "tag": "a",
+   "type": "",
+   "label": "transmembrane",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C114",
+   "selector": "#mwYQ",
+   "tag": "a",
+   "type": "",
+   "label": "proton pumps",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C115",
+   "selector": "#mwYg",
+   "tag": "a",
+   "type": "",
+   "label": "adenosine triphosphate",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C116",
+   "selector": "#mwYw",
+   "tag": "a",
+   "type": "",
+   "label": "Paleoarchean",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C117",
+   "selector": "#mwZA",
+   "tag": "a",
+   "type": "",
+   "label": "cyanobacteria",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C118",
+   "selector": "#mwZQ",
+   "tag": "a",
+   "type": "",
+   "label": "Purple Earth hypothesis",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C119",
+   "selector": "#mwZg",
+   "tag": "a",
+   "type": "",
+   "label": "[5]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C120",
+   "selector": "#mwaw",
+   "tag": "a",
+   "type": "",
+   "label": "species",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  }
+ ],
+ "texts": [
+  {
+   "id": "T1",
+   "selector": "a",
+   "text": "Jump to content",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(248, 249, 250)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T2",
+   "selector": "span",
+   "text": "Main menu",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T3",
+   "selector": "button",
+   "text": "Search",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(248, 249, 250)",
+    "size": 14,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T4",
+   "selector": "span",
+   "text": "Donate",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T5",
+   "selector": "span",
+   "text": "Create account",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T6",
+   "selector": "span",
+   "text": "Log in",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T7",
+   "selector": "h2",
+   "text": "Contents",
+   "colors": {
+    "fg": "rgb(16, 20, 24)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T8",
+   "selector": "button",
+   "text": "hide",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(234, 236, 240)",
+    "size": 12,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T9",
+   "selector": "span",
+   "text": "Overview",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T10",
+   "selector": "span",
+   "text": "Photosynthetic membranes and organelles",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T11",
+   "selector": "span",
+   "text": "Light-dependent reactions",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T12",
+   "selector": "span",
+   "text": "Toggle Light-dependent reactions subsection",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 11.2,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T13",
+   "selector": "span",
+   "text": "Light-independent reactions",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T14",
+   "selector": "span",
+   "text": "Toggle Light-independent reactions subsection",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 11.2,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T15",
+   "selector": "span",
+   "text": "Order and kinetics",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T16",
+   "selector": "span",
+   "text": "Efficiency",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T17",
+   "selector": "span",
+   "text": "Evolution",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T18",
+   "selector": "span",
+   "text": "Toggle Evolution subsection",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 11.2,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T19",
+   "selector": "span",
+   "text": "Experimental history",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T20",
+   "selector": "span",
+   "text": "Toggle Experimental history subsection",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 11.2,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T21",
+   "selector": "span",
+   "text": "Factors",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T22",
+   "selector": "span",
+   "text": "Toggle Factors subsection",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 11.2,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T23",
+   "selector": "span",
+   "text": "See also",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T24",
+   "selector": "span",
+   "text": "Notes",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T25",
+   "selector": "span",
+   "text": "References",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T26",
+   "selector": "span",
+   "text": "Further reading",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T27",
+   "selector": "span",
+   "text": "Toggle Further reading subsection",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 11.2,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T28",
+   "selector": "span",
+   "text": "External links",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T29",
+   "selector": "span",
+   "text": "Photosynthesis",
+   "colors": {
+    "fg": "rgb(16, 20, 24)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 28.8,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T30",
+   "selector": "span",
+   "text": "160 languages",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T31",
+   "selector": "span",
+   "text": "Article",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T32",
+   "selector": "span",
+   "text": "Talk",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T33",
+   "selector": "span",
+   "text": "Read",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T34",
+   "selector": "span",
+   "text": "View source",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T35",
+   "selector": "span",
+   "text": "View history",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T36",
+   "selector": "span",
+   "text": "Save",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T37",
+   "selector": "span",
+   "text": "Tools",
+   "colors": {
+    "fg": "rgb(64, 66, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T38",
+   "selector": "button",
+   "text": "hide",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(234, 236, 240)",
+    "size": 12,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T39",
+   "selector": "span",
+   "text": "Small",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T40",
+   "selector": "span",
+   "text": "Standard",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T41",
+   "selector": "span",
+   "text": "Large",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T42",
+   "selector": "span",
+   "text": "Standard",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T43",
+   "selector": "span",
+   "text": "Wide",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T44",
+   "selector": "span",
+   "text": "Automatic",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T45",
+   "selector": "span",
+   "text": "Light",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T46",
+   "selector": "span",
+   "text": "Dark",
+   "colors": {
+    "fg": "rgb(32, 33, 34)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T47",
+   "selector": "a",
+   "text": "Photosynthesis (disambiguation)",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T48",
+   "selector": "#mwDQ",
+   "text": "carbohydrates",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(248, 249, 250)",
+    "size": 14.144,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T49",
+   "selector": "#mwEg",
+   "text": "phytoplankton",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(248, 249, 250)",
+    "size": 14.144,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T50",
+   "selector": "#mwEw",
+   "text": "vegetation",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(248, 249, 250)",
+    "size": 14.144,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T51",
+   "selector": "#mwGA",
+   "text": "[",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 12.8,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T52",
+   "selector": "#mwGQ",
+   "text": "]",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 12.8,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T53",
+   "selector": "#mwGg",
+   "text": "system",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T54",
+   "selector": "#mwGw",
+   "text": "biological processes",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T55",
+   "selector": "#mwHA",
+   "text": "photopigment",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T56",
+   "selector": "#mwHQ",
+   "text": "autotrophic",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T57",
+   "selector": "#mwHg",
+   "text": "organisms",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T58",
+   "selector": "#mwHw",
+   "text": "plants",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T59",
+   "selector": "#mwIA",
+   "text": "algae",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T60",
+   "selector": "#mwIQ",
+   "text": "cyanobacteria",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T61",
+   "selector": "#mwIg",
+   "text": "light energy",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T62",
+   "selector": "#mwIw",
+   "text": "sunlight",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T63",
+   "selector": "#mwJA",
+   "text": "chemical energy",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T64",
+   "selector": "#mwJQ",
+   "text": "metabolism",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T65",
+   "selector": "#mwKA",
+   "text": "oxygen",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T66",
+   "selector": "#mwKQ",
+   "text": "byproduct",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T67",
+   "selector": "#mwKg",
+   "text": "water splitting",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T68",
+   "selector": "#mwKw",
+   "text": "bonds",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T69",
+   "selector": "#mwLA",
+   "text": "organic compounds",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T70",
+   "selector": "#mwLQ",
+   "text": "compounds",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T71",
+   "selector": "#mwLg",
+   "text": "carbon",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T72",
+   "selector": "#mwLw",
+   "text": "carbohydrates",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T73",
+   "selector": "#mwMA",
+   "text": "sugars",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T74",
+   "selector": "#mwMQ",
+   "text": "glucose",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T75",
+   "selector": "#mwMg",
+   "text": "fructose",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T76",
+   "selector": "#mwMw",
+   "text": "sucrose",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T77",
+   "selector": "#mwNA",
+   "text": "starches",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T78",
+   "selector": "#mwNQ",
+   "text": "phytoglycogen",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T79",
+   "selector": "#mwNg",
+   "text": "cellulose",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T80",
+   "selector": "#mwNw",
+   "text": "cellular respiration",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T81",
+   "selector": "#mwOA",
+   "text": "oxygen content",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T82",
+   "selector": "#mwOQ",
+   "text": "Earth's atmosphere",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T83",
+   "selector": "#mwOg",
+   "text": "biological energy",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T84",
+   "selector": "#mwOw",
+   "text": "complex life",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T85",
+   "selector": "#mwPA",
+   "text": "Earth",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T86",
+   "selector": "#mwPw",
+   "text": "[",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 12.8,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T87",
+   "selector": "#mwQA",
+   "text": "]",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 12.8,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T88",
+   "selector": "#mwQg",
+   "text": "anoxygenic photosynthesis",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T89",
+   "selector": "#mwQw",
+   "text": "bacteria",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T90",
+   "selector": "#mwRA",
+   "text": "purple bacteria",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T91",
+   "selector": "#mwRQ",
+   "text": "bacteriochlorophyll",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T92",
+   "selector": "#mwRg",
+   "text": "hydrogen sulfide",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T93",
+   "selector": "#mwRw",
+   "text": "reductant",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T94",
+   "selector": "#mwSA",
+   "text": "water",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T95",
+   "selector": "#mwSQ",
+   "text": "sulfur",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T96",
+   "selector": "#mwSg",
+   "text": "euxinic",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T97",
+   "selector": "#mwSw",
+   "text": "Canfield oceans",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T98",
+   "selector": "#mwTA",
+   "text": "Boring Billion",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T99",
+   "selector": "#mwTw",
+   "text": "[",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 12.8,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T100",
+   "selector": "#mwUA",
+   "text": "]",
+   "colors": {
+    "fg": "rgb(51, 102, 204)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 12.8,
+    "weight": 400
+   }
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "Contents"
+  },
+  {
+   "level": 1,
+   "text": "Photosynthesis"
+  },
+  {
+   "level": 2,
+   "text": "Overview"
+  },
+  {
+   "level": 2,
+   "text": "Photosynthetic membranes and organelles"
+  },
+  {
+   "level": 2,
+   "text": "Light-dependent reactions"
+  },
+  {
+   "level": 3,
+   "text": "Z scheme"
+  },
+  {
+   "level": 3,
+   "text": "Water photolysis"
+  },
+  {
+   "level": 2,
+   "text": "Light-independent reactions"
+  },
+  {
+   "level": 3,
+   "text": "Calvin cycle"
+  },
+  {
+   "level": 3,
+   "text": "Carbon concentrating mechanisms"
+  },
+  {
+   "level": 4,
+   "text": "On land"
+  },
+  {
+   "level": 4,
+   "text": "In water"
+  },
+  {
+   "level": 2,
+   "text": "Order and kinetics"
+  },
+  {
+   "level": 2,
+   "text": "Efficiency"
+  },
+  {
+   "level": 2,
+   "text": "Evolution"
+  },
+  {
+   "level": 3,
+   "text": "Symbiosis and the origin of chloroplasts"
+  },
+  {
+   "level": 3,
+   "text": "Photosynthetic eukaryotic lineages"
+  },
+  {
+   "level": 3,
+   "text": "Photosynthetic prokaryotic lineages"
+  },
+  {
+   "level": 3,
+   "text": "Cyanobacteria and the evolution of photosynthesis"
+  },
+  {
+   "level": 2,
+   "text": "Experimental history"
+  },
+  {
+   "level": 3,
+   "text": "Discovery"
+  },
+  {
+   "level": 3,
+   "text": "Refinements"
+  },
+  {
+   "level": 3,
+   "text": "Development of the concept"
+  },
+  {
+   "level": 3,
+   "text": "C3 : C4 photosynthesis research"
+  },
+  {
+   "level": 2,
+   "text": "Factors"
+  },
+  {
+   "level": 3,
+   "text": "Light intensity (irradiance), wavelength and temperature"
+  },
+  {
+   "level": 3,
+   "text": "Carbon dioxide levels and photorespiration"
+  },
+  {
+   "level": 2,
+   "text": "See also"
+  },
+  {
+   "level": 2,
+   "text": "Notes"
+  },
+  {
+   "level": 2,
+   "text": "References"
+  },
+  {
+   "level": 2,
+   "text": "Further reading"
+  },
+  {
+   "level": 3,
+   "text": "Books"
+  },
+  {
+   "level": 3,
+   "text": "Papers"
+  },
+  {
+   "level": 2,
+   "text": "External links"
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I2",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I3",
+   "selector": "#mwDo0",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I4",
+   "selector": "#mwCw",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I5",
+   "selector": "#mwEA",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I6",
+   "selector": "#mwuA",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I7",
+   "selector": "#mwAT4",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I8",
+   "selector": "#mwAYs",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I9",
+   "selector": "#mwAbo",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I10",
+   "selector": "#mwAig",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I11",
+   "selector": "#mwAls",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I12",
+   "selector": "#mwBFY",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I13",
+   "selector": "#mwBUw",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I14",
+   "selector": "#mwBbc",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I15",
+   "selector": "#mwBl4",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I16",
+   "selector": "#mwBnw",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I17",
+   "selector": "#mwBp0",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I18",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I19",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I20",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": true
+  },
+  {
+   "id": "I21",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": true
+  },
+  {
+   "id": "I22",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I23",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I24",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I25",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I26",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I27",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I28",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I29",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I30",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I31",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I32",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I33",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I34",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  }
+ ],
+ "lang": "en",
+ "sampled": true
+}

@@ -1,0 +1,108 @@
+{
+  "model": "qwen2.5:1.5b",
+  "runs": [
+    {
+      "scenario": "01_demo_form_assist",
+      "status": "completed",
+      "thread_id": "TH-7c15f4c9dd52456eaeba3ba2ffecc451",
+      "run_id": "RUN-9c307611465841b986c2e49cce9f638a",
+      "seconds": 15,
+      "llm_calls": 3,
+      "tools": [
+        "get_page_content"
+      ],
+      "normalized_calls": 1,
+      "recoveries": [
+        "answer_without_evidence"
+      ]
+    },
+    {
+      "scenario": "02_demo_form_audit",
+      "status": "completed",
+      "thread_id": "TH-cfaaaf0650d946f48d0b4f09099412c2",
+      "run_id": "RUN-7c200006ddec480bb821d6a0a141d464",
+      "seconds": 45,
+      "llm_calls": 2,
+      "tools": [
+        "audit_accessibility"
+      ],
+      "normalized_calls": 1,
+      "recoveries": []
+    },
+    {
+      "scenario": "03_demo_form_fixed_compare",
+      "status": "completed",
+      "thread_id": "TH-cfaaaf0650d946f48d0b4f09099412c2",
+      "run_id": "RUN-ea5e7da4b1534c9eb57199f13464867f",
+      "seconds": 123,
+      "llm_calls": 4,
+      "tools": [
+        "inspect_page"
+      ],
+      "normalized_calls": 1,
+      "recoveries": [
+        "answer_without_evidence",
+        "ungrounded_element_ids"
+      ]
+    },
+    {
+      "scenario": "04_w3c_bad_before_audit",
+      "status": "completed",
+      "thread_id": "TH-df90180382e840a5b52f329658b10c07",
+      "run_id": "RUN-f5c9cec1d718492ba89d5db83b151e62",
+      "seconds": 105,
+      "llm_calls": 4,
+      "tools": [
+        "audit_accessibility"
+      ],
+      "normalized_calls": 1,
+      "recoveries": [
+        "empty_response",
+        "ungrounded_element_ids"
+      ]
+    },
+    {
+      "scenario": "05_w3c_bad_after_compare",
+      "status": "completed",
+      "thread_id": "TH-d40da8f81a4d495491ec8964cec8853b",
+      "run_id": "RUN-2b288900533b47a4afde97f1a1306270",
+      "seconds": 45,
+      "llm_calls": 2,
+      "tools": [
+        "compare_audits"
+      ],
+      "normalized_calls": 0,
+      "recoveries": []
+    },
+    {
+      "scenario": "06_education_assist_hindi",
+      "status": "completed",
+      "thread_id": "TH-c0f3e0632978401594798094ac1f6d3d",
+      "run_id": "RUN-6774d3f4a70d41b3ab371da961acc44a",
+      "seconds": 42,
+      "llm_calls": 3,
+      "tools": [
+        "get_page_content"
+      ],
+      "normalized_calls": 0,
+      "recoveries": [
+        "answer_without_evidence"
+      ]
+    },
+    {
+      "scenario": "07_docs_audit",
+      "status": "completed",
+      "thread_id": "TH-0283c303afe744cfb35cb9bac05d29ac",
+      "run_id": "RUN-be154be2aa5e472dbb41b194e150d3b3",
+      "seconds": 17,
+      "llm_calls": 3,
+      "tools": [
+        "audit_accessibility"
+      ],
+      "normalized_calls": 1,
+      "recoveries": [
+        "empty_response"
+      ]
+    }
+  ]
+}

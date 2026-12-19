@@ -1,0 +1,2475 @@
+{
+ "origin": "https://docs.python.org",
+ "title": "3. An Informal Introduction to Python — Python 3.15.3 documentation",
+ "controls": [
+  {
+   "id": "C1",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "index",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C2",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "modules",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C3",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "next",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C4",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "previous",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C5",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Python",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C6",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "Language",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C7",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "Python version",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C8",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.15.3 documentation",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C9",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "The Python Tutorial",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C10",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3. An Informal Introduction to Python",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C11",
+   "selector": "#search-box",
+   "tag": "input",
+   "type": "search",
+   "label": "Quick search",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C12",
+   "selector": "input",
+   "tag": "input",
+   "type": "submit",
+   "label": "Go",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C13",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "Theme Auto Light Dark",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C14",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": ">>>",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C15",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "…",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C16",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "int",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C17",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "float",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C18",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "floor division",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C19",
+   "selector": "#id1",
+   "tag": "a",
+   "type": "",
+   "label": "[1]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "doc-noteref",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C20",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "int",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C21",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "float",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C22",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Decimal",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C23",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Fraction",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C24",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "complex numbers",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C25",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "str",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C26",
+   "selector": "#id2",
+   "tag": "a",
+   "type": "",
+   "label": "[2]",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "doc-noteref",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C27",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "print()",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C28",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "the FAQ entry",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C29",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "immutable",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C30",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "len()",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C31",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Text Sequence Type — str",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C32",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "String Methods",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C33",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "f-strings",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C34",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Format string syntax",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C35",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "str.format()",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C36",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "printf-style String Formatting",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C37",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "sequence",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C38",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "immutable",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C39",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "mutable",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C40",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "list.append()",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C41",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "shallow copy",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C42",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "len()",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C43",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Fibonacci series",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C44",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "while",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C45",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "print()",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C46",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "1",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "doc-backlink",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C47",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "2",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "doc-backlink",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C48",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Table of Contents",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C49",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3. An Informal Introduction to Python",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C50",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.1. Using Python as a Calculator",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C51",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.1.1. Numbers",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C52",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.1.2. Text",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C53",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.1.3. Lists",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C54",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.2. First Steps Towards Programming",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C55",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "2. Using the Python Interpreter",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C56",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "4. More Control Flow Tools",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C57",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Report a bug",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C58",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Improve this page",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C59",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Show source",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C60",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "index",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C61",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "modules",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C62",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "next",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C63",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "previous",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C64",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Python",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C65",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "Language",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C66",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "Python version",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C67",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3.15.3 documentation",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C68",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "The Python Tutorial",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C69",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "3. An Informal Introduction to Python",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C70",
+   "selector": "#search-box",
+   "tag": "input",
+   "type": "search",
+   "label": "Quick search",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C71",
+   "selector": "input",
+   "tag": "input",
+   "type": "submit",
+   "label": "Go",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C72",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "Theme Auto Light Dark",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C73",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Copyright",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C74",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "History and License",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C75",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Please donate.",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C76",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Found a bug",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C77",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Sphinx",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  }
+ ],
+ "texts": [
+  {
+   "id": "T1",
+   "selector": "a",
+   "text": "index",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T2",
+   "selector": "a",
+   "text": "modules",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T3",
+   "selector": "a",
+   "text": "next",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T4",
+   "selector": "a",
+   "text": "previous",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T5",
+   "selector": "a",
+   "text": "Python",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T6",
+   "selector": "a",
+   "text": "3.15.3 documentation",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T7",
+   "selector": "a",
+   "text": "The Python Tutorial",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T8",
+   "selector": "span",
+   "text": "3.",
+   "colors": {
+    "fg": "rgb(68, 68, 68)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T9",
+   "selector": "span",
+   "text": "3.",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 32,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T10",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 114, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T11",
+   "selector": "span",
+   "text": "…",
+   "colors": {
+    "fg": "rgb(0, 114, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T12",
+   "selector": "p",
+   "text": "You can use the “Copy” button (it appears in the upper-right corner when hovering over or tapping a code example), which strips prompts and omits output, to copy and paste the inpu",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T13",
+   "selector": "span",
+   "text": "#",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T14",
+   "selector": "p",
+   "text": "Some examples:",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T15",
+   "selector": "span",
+   "text": "# this is the first comment",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T16",
+   "selector": "span",
+   "text": "spam",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T17",
+   "selector": "span",
+   "text": "=",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T18",
+   "selector": "span",
+   "text": "1",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T19",
+   "selector": "span",
+   "text": "# and this is the second comment",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T20",
+   "selector": "span",
+   "text": "# ... and now a third!",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T21",
+   "selector": "span",
+   "text": "text",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T22",
+   "selector": "span",
+   "text": "=",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T23",
+   "selector": "span",
+   "text": "\"# This is not a comment because it's inside quotes.\"",
+   "colors": {
+    "fg": "rgb(186, 33, 33)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T24",
+   "selector": "span",
+   "text": "3.1.",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 25.6,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T25",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T26",
+   "selector": "span",
+   "text": "3.1.1.",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 22.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T27",
+   "selector": "span",
+   "text": "+",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T28",
+   "selector": "span",
+   "text": "-",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T29",
+   "selector": "span",
+   "text": "*",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T30",
+   "selector": "span",
+   "text": "/",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T31",
+   "selector": "span",
+   "text": "()",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T32",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T33",
+   "selector": "span",
+   "text": "2",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T34",
+   "selector": "span",
+   "text": "+",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T35",
+   "selector": "span",
+   "text": "2",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T36",
+   "selector": "span",
+   "text": "4",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T37",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T38",
+   "selector": "span",
+   "text": "50",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T39",
+   "selector": "span",
+   "text": "-",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T40",
+   "selector": "span",
+   "text": "5",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T41",
+   "selector": "span",
+   "text": "*",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T42",
+   "selector": "span",
+   "text": "6",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T43",
+   "selector": "span",
+   "text": "20",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T44",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T45",
+   "selector": "span",
+   "text": "(",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T46",
+   "selector": "span",
+   "text": "50",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T47",
+   "selector": "span",
+   "text": "-",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T48",
+   "selector": "span",
+   "text": "5",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T49",
+   "selector": "span",
+   "text": "*",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T50",
+   "selector": "span",
+   "text": "6",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T51",
+   "selector": "span",
+   "text": ")",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T52",
+   "selector": "span",
+   "text": "/",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T53",
+   "selector": "span",
+   "text": "4",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T54",
+   "selector": "span",
+   "text": "5.0",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T55",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T56",
+   "selector": "span",
+   "text": "8",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T57",
+   "selector": "span",
+   "text": "/",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T58",
+   "selector": "span",
+   "text": "5",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T59",
+   "selector": "span",
+   "text": "# division always returns a floating-point number",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T60",
+   "selector": "span",
+   "text": "1.6",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T61",
+   "selector": "span",
+   "text": "2",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T62",
+   "selector": "span",
+   "text": "4",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T63",
+   "selector": "span",
+   "text": "20",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T64",
+   "selector": "span",
+   "text": "int",
+   "colors": {
+    "fg": "rgb(0, 114, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T65",
+   "selector": "span",
+   "text": "5.0",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T66",
+   "selector": "span",
+   "text": "1.6",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T67",
+   "selector": "span",
+   "text": "float",
+   "colors": {
+    "fg": "rgb(0, 114, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T68",
+   "selector": "span",
+   "text": "/",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T69",
+   "selector": "span",
+   "text": "floor division",
+   "colors": {
+    "fg": "rgb(0, 114, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T70",
+   "selector": "span",
+   "text": "//",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T71",
+   "selector": "span",
+   "text": "%",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T72",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T73",
+   "selector": "span",
+   "text": "17",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T74",
+   "selector": "span",
+   "text": "/",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T75",
+   "selector": "span",
+   "text": "3",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T76",
+   "selector": "span",
+   "text": "# classic division returns a float",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T77",
+   "selector": "span",
+   "text": "5.666666666666667",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T78",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T79",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T80",
+   "selector": "span",
+   "text": "17",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T81",
+   "selector": "span",
+   "text": "//",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T82",
+   "selector": "span",
+   "text": "3",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T83",
+   "selector": "span",
+   "text": "# floor division discards the fractional part",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T84",
+   "selector": "span",
+   "text": "5",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T85",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T86",
+   "selector": "span",
+   "text": "17",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T87",
+   "selector": "span",
+   "text": "%",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T88",
+   "selector": "span",
+   "text": "3",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T89",
+   "selector": "span",
+   "text": "# the % operator returns the remainder of the division",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T90",
+   "selector": "span",
+   "text": "2",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T91",
+   "selector": "span",
+   "text": ">>>",
+   "colors": {
+    "fg": "rgb(0, 0, 128)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T92",
+   "selector": "span",
+   "text": "5",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T93",
+   "selector": "span",
+   "text": "*",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T94",
+   "selector": "span",
+   "text": "3",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T95",
+   "selector": "span",
+   "text": "+",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T96",
+   "selector": "span",
+   "text": "2",
+   "colors": {
+    "fg": "rgb(102, 102, 102)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T97",
+   "selector": "span",
+   "text": "# floored quotient * divisor + remainder",
+   "colors": {
+    "fg": "rgb(61, 123, 123)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T98",
+   "selector": "span",
+   "text": "17",
+   "colors": {
+    "fg": "rgb(113, 113, 113)",
+    "bg": "rgb(248, 248, 248)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T99",
+   "selector": "span",
+   "text": "**",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(236, 240, 243)",
+    "size": 15.44,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T100",
+   "selector": "span",
+   "text": "[",
+   "colors": {
+    "fg": "rgb(0, 114, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  }
+ ],
+ "headings": [
+  {
+   "level": 1,
+   "text": "3. An Informal Introduction to Python¶"
+  },
+  {
+   "level": 2,
+   "text": "3.1. Using Python as a Calculator¶"
+  },
+  {
+   "level": 3,
+   "text": "3.1.1. Numbers¶"
+  },
+  {
+   "level": 3,
+   "text": "3.1.2. Text¶"
+  },
+  {
+   "level": 3,
+   "text": "3.1.3. Lists¶"
+  },
+  {
+   "level": 2,
+   "text": "3.2. First Steps Towards Programming¶"
+  },
+  {
+   "level": 3,
+   "text": "Table of Contents"
+  },
+  {
+   "level": 4,
+   "text": "Previous topic"
+  },
+  {
+   "level": 4,
+   "text": "Next topic"
+  },
+  {
+   "level": 3,
+   "text": "This page"
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I2",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  }
+ ],
+ "lang": "en",
+ "sampled": true
+}

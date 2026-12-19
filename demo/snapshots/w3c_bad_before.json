@@ -1,0 +1,1712 @@
+{
+ "origin": "https://www.w3.org",
+ "title": "Welcome to CityLights! [Inaccessible Home Page]",
+ "controls": [
+  {
+   "id": "C1",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Skip to inaccessible demo page",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C2",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "W3C Home",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C3",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "WAI Home",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C4",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Overview",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C5",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Inaccessible Home Page Report",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C6",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Accessible Home Page",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C7",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Accessible Home Page Report",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C8",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Show Annotations",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C9",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "News",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C10",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Tickets",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C11",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Survey",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C12",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Template",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C13",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C14",
+   "selector": "select",
+   "tag": "select",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C15",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C16",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C17",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C18",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C19",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Heat wave linked to temperatures",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C20",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Man Gets Nine Months in Violin Case",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C21",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Lack of brains hinders research",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C22",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C23",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C24",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C25",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Click here",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C26",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Click here",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C27",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Read More...",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C28",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Read More...",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C29",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Copyright",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C30",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "W3C",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C31",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "MIT",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C32",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "ERCIM",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C33",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Keio",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C34",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "changelog",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C35",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Shadi Abou-Zahra",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C36",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Education and Outreach Working Group (EOWG)",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C37",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "WAI-TIES",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C38",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "WAI-AGE",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C39",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Acknowledgements",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C40",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "WAI Site Map",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C41",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Help with WAI Website",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C42",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Search",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C43",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Contacting WAI",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C44",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "wai-eo-editors@w3.org",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C45",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "wai@w3.org",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C46",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Copyright",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C47",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "W3C",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C48",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "MIT",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C49",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "ERCIM",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C50",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Keio",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C51",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "liability",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C52",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "trademark",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C53",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "document use",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C54",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "software licensing",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C55",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "public",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C56",
+   "selector": "a",
+   "tag": "a",
+   "type": "",
+   "label": "Member",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  }
+ ],
+ "texts": [
+  {
+   "id": "T1",
+   "selector": "a",
+   "text": "Skip to inaccessible demo page",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T2",
+   "selector": "span",
+   "text": "Inaccessible Home Page",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18.144,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T3",
+   "selector": "span",
+   "text": "-",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 28.8,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T4",
+   "selector": "p",
+   "text": "Improving a Web site using Web Content Accessibility Guidelines (WCAG) 2.0",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T5",
+   "selector": "a",
+   "text": "Overview",
+   "colors": {
+    "fg": "rgb(34, 34, 34)",
+    "bg": "rgb(238, 238, 238)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T6",
+   "selector": "span",
+   "text": "Current location:",
+   "colors": {
+    "fg": "rgb(34, 34, 34)",
+    "bg": "rgb(215, 215, 205)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T7",
+   "selector": "span",
+   "text": "Inaccessible",
+   "colors": null
+  },
+  {
+   "id": "T8",
+   "selector": "span",
+   "text": "Inaccessible Home Page",
+   "colors": {
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(215, 215, 205)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T9",
+   "selector": "span",
+   "text": "Accessible",
+   "colors": {
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(215, 215, 205)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T10",
+   "selector": "span",
+   "text": "Accessible Home Page",
+   "colors": {
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(215, 215, 205)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T11",
+   "selector": "a",
+   "text": "News",
+   "colors": {
+    "fg": "rgb(34, 34, 34)",
+    "bg": "rgb(238, 238, 238)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T12",
+   "selector": "a",
+   "text": "Tickets",
+   "colors": {
+    "fg": "rgb(34, 34, 34)",
+    "bg": "rgb(238, 238, 238)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T13",
+   "selector": "a",
+   "text": "Survey",
+   "colors": {
+    "fg": "rgb(34, 34, 34)",
+    "bg": "rgb(238, 238, 238)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T14",
+   "selector": "a",
+   "text": "Template",
+   "colors": {
+    "fg": "rgb(34, 34, 34)",
+    "bg": "rgb(238, 238, 238)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T15",
+   "selector": "#startcontent",
+   "text": "Demo starts here",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(215, 215, 205)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T16",
+   "selector": "p",
+   "text": "Welcome to CityLights",
+   "colors": {
+    "fg": "rgb(65, 84, 93)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 24,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T17",
+   "selector": "p",
+   "text": "Citylights is the new portal for visitors and residents. Find out what's on, book tickets, and get the latest news.",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 15,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T18",
+   "selector": "a",
+   "text": "Heat wave linked to temperatures",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(237, 237, 237)",
+    "size": 15,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T19",
+   "selector": "a",
+   "text": "Man Gets Nine Months in Violin Case",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(237, 237, 237)",
+    "size": 15,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T20",
+   "selector": "a",
+   "text": "Lack of brains hinders research",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(237, 237, 237)",
+    "size": 15,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T21",
+   "selector": "p",
+   "text": "Elsewhere on the Web",
+   "colors": {
+    "fg": "rgb(65, 84, 93)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 20,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T22",
+   "selector": "a",
+   "text": "Click here",
+   "colors": {
+    "fg": "rgb(34, 108, 142)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 15,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T23",
+   "selector": "a",
+   "text": "Click here",
+   "colors": {
+    "fg": "rgb(34, 108, 142)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 15,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T24",
+   "selector": "a",
+   "text": "Read More...",
+   "colors": {
+    "fg": "rgb(34, 108, 142)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T25",
+   "selector": "a",
+   "text": "Read More...",
+   "colors": {
+    "fg": "rgb(34, 108, 142)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 16,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T26",
+   "selector": "a",
+   "text": "Copyright",
+   "colors": {
+    "fg": "rgb(34, 108, 142)",
+    "bg": "rgb(237, 237, 237)",
+    "size": 10,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T27",
+   "selector": "a",
+   "text": "Keio",
+   "colors": {
+    "fg": "rgb(34, 108, 142)",
+    "bg": "rgb(237, 237, 237)",
+    "size": 10,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T28",
+   "selector": "a",
+   "text": "changelog",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T29",
+   "selector": "a",
+   "text": "Shadi Abou-Zahra",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T30",
+   "selector": "a",
+   "text": "Education and Outreach Working Group (EOWG)",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T31",
+   "selector": "a",
+   "text": "Acknowledgements",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T32",
+   "selector": "a",
+   "text": "WAI Site Map",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T33",
+   "selector": "a",
+   "text": "Help with WAI Website",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T34",
+   "selector": "a",
+   "text": "Search",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T35",
+   "selector": "a",
+   "text": "Contacting WAI",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T36",
+   "selector": "a",
+   "text": "wai-eo-editors@w3.org",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T37",
+   "selector": "a",
+   "text": "wai@w3.org",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T38",
+   "selector": "a",
+   "text": "Copyright",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T39",
+   "selector": "a",
+   "text": "Keio",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T40",
+   "selector": "a",
+   "text": "liability",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T41",
+   "selector": "a",
+   "text": "trademark",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T42",
+   "selector": "a",
+   "text": "document use",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T43",
+   "selector": "a",
+   "text": "software licensing",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T44",
+   "selector": "a",
+   "text": "public",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T45",
+   "selector": "a",
+   "text": "Member",
+   "colors": {
+    "fg": "rgb(0, 0, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 14.4,
+    "weight": 400
+   }
+  }
+ ],
+ "headings": [
+  {
+   "level": 1,
+   "text": "Inaccessible Home Page - Before and After Demonstration"
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I2",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I3",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I4",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I5",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I6",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I7",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I8",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I9",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I10",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I11",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I12",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I13",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I14",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I15",
+   "selector": "img[name=\"nav_home\"]",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I16",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I17",
+   "selector": "img[name=\"nav_news\"]",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I18",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I19",
+   "selector": "img[name=\"nav_facts\"]",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I20",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I21",
+   "selector": "img[name=\"nav_survey\"]",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I22",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I23",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I24",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I25",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I26",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I27",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": true
+  },
+  {
+   "id": "I28",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": true
+  },
+  {
+   "id": "I29",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": true
+  },
+  {
+   "id": "I30",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I31",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I32",
+   "selector": "img",
+   "altPresent": true,
+   "decorative": false
+  },
+  {
+   "id": "I33",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I34",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I35",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I36",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I37",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I38",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I39",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I40",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I41",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  },
+  {
+   "id": "I42",
+   "selector": "img",
+   "altPresent": false,
+   "decorative": false
+  }
+ ],
+ "lang": "",
+ "sampled": true
+}

@@ -1,0 +1,216 @@
+{
+ "origin": "http://127.0.0.1:8765",
+ "title": "AccessBridge demo form (fixed)",
+ "controls": [
+  {
+   "id": "C1",
+   "selector": "#name",
+   "tag": "input",
+   "type": "",
+   "label": "Practice name (required)",
+   "required": true,
+   "missing": true,
+   "invalid": true,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "off",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C2",
+   "selector": "#email",
+   "tag": "input",
+   "type": "email",
+   "label": "Sample email (required)",
+   "required": true,
+   "missing": true,
+   "invalid": true,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "off",
+   "hint": "Use a made-up address such as learner@example.org.",
+   "upload": ""
+  },
+  {
+   "id": "C3",
+   "selector": "#document",
+   "tag": "input",
+   "type": "file",
+   "label": "Supporting file (PDF, optional)",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ".pdf"
+  },
+  {
+   "id": "C4",
+   "selector": "button",
+   "tag": "button",
+   "type": "button",
+   "label": "Custom action",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  },
+  {
+   "id": "C5",
+   "selector": "button",
+   "tag": "button",
+   "type": "submit",
+   "label": "Practice submit",
+   "required": false,
+   "missing": false,
+   "invalid": false,
+   "formatError": false,
+   "disabled": false,
+   "tabIndex": 0,
+   "role": "",
+   "autocomplete": "",
+   "hint": "",
+   "upload": ""
+  }
+ ],
+ "texts": [
+  {
+   "id": "T1",
+   "selector": "h1",
+   "text": "Sample course registration",
+   "colors": {
+    "fg": "rgb(37, 37, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 36,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T2",
+   "selector": "p",
+   "text": "This is a fictional practice form. Do not enter personal information.",
+   "colors": {
+    "fg": "rgb(37, 37, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T3",
+   "selector": "p",
+   "text": "Registration requires a practice name and a sample email. Optional supporting file: PDF.",
+   "colors": {
+    "fg": "rgb(85, 85, 85)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T4",
+   "selector": "h2",
+   "text": "Application details",
+   "colors": {
+    "fg": "rgb(37, 37, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 27,
+    "weight": 700
+   }
+  },
+  {
+   "id": "T5",
+   "selector": "label",
+   "text": "Practice name (required)",
+   "colors": {
+    "fg": "rgb(37, 37, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T6",
+   "selector": "label",
+   "text": "Sample email (required)",
+   "colors": {
+    "fg": "rgb(37, 37, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T7",
+   "selector": "#email-hint",
+   "text": "Use a made-up address such as learner@example.org.",
+   "colors": {
+    "fg": "rgb(85, 85, 85)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T8",
+   "selector": "label",
+   "text": "Supporting file (PDF, optional)",
+   "colors": {
+    "fg": "rgb(37, 37, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": 18,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T9",
+   "selector": "button",
+   "text": "Custom action",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(240, 240, 240)",
+    "size": 13.3333,
+    "weight": 400
+   }
+  },
+  {
+   "id": "T10",
+   "selector": "button",
+   "text": "Practice submit",
+   "colors": {
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(240, 240, 240)",
+    "size": 13.3333,
+    "weight": 400
+   }
+  }
+ ],
+ "headings": [
+  {
+   "level": 1,
+   "text": "Sample course registration"
+  },
+  {
+   "level": 2,
+   "text": "Application details"
+  }
+ ],
+ "images": [],
+ "lang": "en",
+ "sampled": true
+}
