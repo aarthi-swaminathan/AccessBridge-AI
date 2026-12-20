@@ -3,14 +3,15 @@
 let lastPage=null,lastUrl="";
 
 /* ---------- Saved settings ---------- */
-const SELECTS=["language","mode","model","level","scale","agentModel"],CHECKS=["spacing","contrast","dyslexia","focus"];
-const DEFAULTS={language:"en",mode:"local",model:"qwen3:4b",agentModel:"qwen3:4b",level:"3",scale:"100",spacing:false,contrast:false,dyslexia:false,focus:false};
+const SELECTS=["language","mode","model","level","scale","agentModel","agentEngine"],CHECKS=["spacing","contrast","dyslexia","focus"];
+const DEFAULTS={language:"en",mode:"local",model:"qwen3:4b",agentModel:"qwen3:4b",agentEngine:"auto",level:"3",scale:"100",spacing:false,contrast:false,dyslexia:false,focus:false};
 async function loadSettings(){
  let saved={};try{saved=(await chrome.storage.local.get("settings")).settings||{};}catch(e){}
  const s={...DEFAULTS,...saved};
  for(const id of SELECTS){const el=$(id);if(s[id]!=null&&(el.tagName!=="SELECT"||[...el.options].some(o=>o.value===String(s[id]))))el.value=s[id];}
  for(const id of CHECKS)$(id).checked=!!s[id];
  $("modelBox").hidden=$("mode").value!=="ollama";
+ if($("agentModelBox"))$("agentModelBox").hidden=$("agentEngine").value==="builtin";
 }
 function currentSettings(){const s={};for(const id of SELECTS)s[id]=$(id).value;for(const id of CHECKS)s[id]=$(id).checked;return s;}
 function saveSettings(){try{chrome.storage.local.set({settings:currentSettings()});}catch(e){}}

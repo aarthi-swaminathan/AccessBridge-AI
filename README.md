@@ -1,4 +1,4 @@
-# AccessBridge AI — Chrome extension (v2.0.0)
+# AccessBridge AI — Chrome extension (v2.1.0)
 
 Agentic Web Accessibility Assistant · work in progress
 
@@ -131,3 +131,16 @@ Same Ollama setup as above (`OLLAMA_ORIGINS` set to your extension ID, `ollama s
 
 The logs in `logs/` were produced with the local model qwen3:4b (Ollama, CPU only, about 15-40 s per turn) on https://scholarships.gov.in/ using the same panel and agent code. Re-run them in Chrome and replace the files if you want logs from the extension itself.
 
+
+
+## What's new in v2.1: works without any AI model
+
+The **Agent** tab no longer needs Ollama. Its **Engine** setting has three choices:
+
+| Engine | What happens | Needs |
+|---|---|---|
+| Automatic (default) | Uses a local AI model if one is already set up and reachable; otherwise uses the built-in planner. No error, no scary permission prompt. | nothing |
+| Built-in planner | A rule-based planner picks tools from keywords in your question (address/safety, reading level, deadlines, form fields, links), runs the same 7 tools and shows the same Thought / Tool call / Result steps, then writes a plain-language answer from the real tool results. | nothing |
+| Local AI model (Ollama) | The LLM loop described above. | Ollama + a local model |
+
+The built-in planner has no language model, so its "thoughts" are fixed templates and it cannot handle open-ended questions; the tools and their results are the same real ones. Conversation logs record which engine was used. Everything runs on the user's own computer in every mode.

@@ -67,27 +67,55 @@ function renderAgentEvent(e){
 }
 
 /* ---------- Run ---------- */
+async function ollamaReady(){
+ try{const c=new AbortController(),t=setTimeout(()=>c.abort(),2500);const r=await fetch("http://127.0.0.1:11434/api/tags",{signal:c.signal});clearTimeout(t);return r.ok;}catch(e){return false;}
+}
+$("agentEngine").addEventListener("change",()=>{$("agentModelBox").hidden=$("agentEngine").value==="builtin";});
+$("agentModelBox").hidden=$("agentEngine").value==="builtin";
 $("agentRun").onclick=async()=>{
  if(agentBusy||busy)return;
- const task=$("agentTask").value.trim(),model=$("agentModel").value.trim();
+ const task=$("agentTask").value.trim(),model=$("agentModel").value.trim(),engine=$("agentEngine").value;
  if(!task){status("Type a question for the agent first.");return;}
- if(!model||/cloud/i.test(model)){status("Enter an installed local Ollama model name (not a cloud model).");return;}
- agentBusy=true;$("agentRun").disabled=true;$("agentSteps").replaceChildren();$("agentLog").disabled=true;
+ if(engine==="ollama"&&(!model||/cloud/i.test(model))){status("Enter an installed local Ollama model name (not a cloud model).");return;}
+ agentBusy=true;$("agentRun").disabled=true;$("agentSteps").replaceChildren();$("agentLog").disabled=true;agentMessages=[];
  try{
-  const granted=await chrome.permissions.request({origins:["http://127.0.0.1/*"]});
-  if(!granted){status("Permission to contact the local Ollama server was not granted.");return;}
+  // Decide the engine. Only an explicit "Ollama" choice shows Chrome's permission prompt.
+  let useLLM=false,note="";
+  if(engine==="ollama"){
+   const granted=await chrome.permissions.request({origins:["http://127.0.0.1/*"]});
+   if(!granted){status("Permission to contact the local Ollama server was not granted.");return;}
+   useLLM=true;
+  }else if(engine==="auto"){
+   if(model&&!/cloud/i.test(model)&&await chrome.permissions.contains({origins:["http://127.0.0.1/*"]})&&await ollamaReady())useLLM=true;
+   else note="No local AI model is set up, so the built-in planner is used. It needs no install. Choose 'Local AI model (Ollama)' to use a model.";
+  }
   const site=siteInfo(await activeBrowserTab());
   if(!site)throw Error("Open a normal HTTP/HTTPS webpage first.");
   tabId=site.id;agentUrl=site.url;agentPageCache=null;
   try{await inject(clearPage);}catch(e){offerSitePermission(site);throw Error("Chrome has not allowed access to "+site.hostname+". Click Allow access, then run the agent again.");}
   trace=[];runId=crypto.randomUUID();agentRunId=runId;logDisplay();
   const fullTask="Current page address: "+site.url.split(/[?#]/)[0]+"\nUser question: "+task;
-  agentTask=fullTask;agentModel=model;
-  status("Agent running on "+site.hostname+"…");
-  const out=await runAgentLoop({task:fullTask,maxTurns:8,tools:agentTools,onEvent:renderAgentEvent,
-   chat:(messages,turn)=>tool("llm_turn_"+turn,{model,messages_in_context:messages.length},()=>agentChat(model,messages),r=>({reply_characters:r.length}))});
+  agentTask=fullTask;
+  let out=null,events=0;
+  const onEvent=e=>{events++;renderAgentEvent(e);};
+  if(useLLM){
+   agentModel=model;status("Agent running on "+site.hostname+" with "+model+"…");
+   try{
+    out=await runAgentLoop({task:fullTask,maxTurns:8,tools:agentTools,onEvent,
+     chat:(messages,turn)=>tool("llm_turn_"+turn,{model,messages_in_context:messages.length},()=>agentChat(model,messages),r=>({reply_characters:r.length}))});
+   }catch(e){
+    if(engine==="auto"&&events===0){useLLM=false;note="Could not reach the local AI model ("+(e.message||e)+"). Using the built-in planner instead.";}
+    else throw e;
+   }
+  }
+  if(!useLLM){
+   agentModel="built-in rule-based planner (no language model)";
+   if(note)stepBox("thought","Built-in planner",note+" Steps below are chosen by simple rules from keywords in your question; the tools and their results are real.",true);
+   status("Built-in planner running on "+site.hostname+"…");
+   out=await runScriptedAgent({task:fullTask,tools:agentTools,onEvent:renderAgentEvent});
+  }
   agentMessages=out.messages;$("agentLog").disabled=false;
-  status("Agent finished in "+out.turns+" turn(s). Download the conversation log for your submission.");
+  status((useLLM?"Agent":"Built-in planner")+" finished in "+out.turns+" step(s). You can download the conversation log.");
  }catch(e){if(e.messages){agentMessages=e.messages;agentRunId=runId;}status("Agent stopped: "+(e.message||e));stepBox("error","Stopped",String(e.message||e),true);if(agentMessages.length)$("agentLog").disabled=false;}
  finally{agentBusy=false;$("agentRun").disabled=false;}
 };

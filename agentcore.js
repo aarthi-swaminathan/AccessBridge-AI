@@ -85,6 +85,70 @@ function agentLogMarkdown({task,model,runId,messages}){
  return out.join("\n");
 }
 
+/* ---------- Built-in planner (v2.1): no language model, same tools, same events ---------- */
+const SENSITIVE=/password|otp|\bpin\b|card|account|aadhaar|cvv|verification|bank/i;
+function composeBuiltinAnswer(ctx){
+ const out=[];
+ if(ctx.url)out.push("Address "+ctx.url.host+": "+(ctx.url.flags.length?"warning signs found: "+ctx.url.flags.join(" "):"no obvious warning signs."));
+ if(ctx.readErr)out.push("Reading level could not be calculated: "+ctx.readErr);
+ else if(ctx.read)out.push("Reading level: "+ctx.read.label+" (Flesch reading ease "+ctx.read.flesch_reading_ease+", grade level "+ctx.read.grade_level+").");
+ if(ctx.wantDates){
+  if(!ctx.dates.length)out.push("No dates were found in the visible page text.");
+  else out.push("Dates found: "+ctx.dates.map(d=>{const x=ctx.days[d.date_text];return d.date_text+(x?(x.days_remaining>0?" ("+x.days_remaining+" days left)":x.days_remaining===0?" (today)":" (already passed)"):"");}).join("; ")+".");
+ }
+ if(ctx.forms){
+  if(!ctx.forms.count)out.push("No labelled form fields were found on this page.");
+  else{const sens=ctx.forms.fields.filter(f=>f.type==="password"||SENSITIVE.test(f.label)).map(f=>f.label);out.push("Found "+ctx.forms.count+" form field(s): "+ctx.forms.fields.map(f=>f.label+(f.required?" (required)":"")).join(", ")+". "+(sens.length?"These look sensitive, so be sure you trust the site first: "+sens.join(", ")+".":"None look like passwords, OTPs or card details."));}
+ }
+ if(ctx.links){
+  if(!ctx.links.length)out.push("No links were found on this page.");
+  else{const bad=ctx.linkChecks.filter(c=>c.flags.length);out.push("Checked "+ctx.linkChecks.length+" of "+ctx.links.length+" listed links: "+(bad.length?bad.map(c=>c.host+" ("+c.flags[0]+")").join("; "):"none showed obvious warning signs ("+[...new Set(ctx.linkChecks.map(c=>c.host))].join(", ")+")")+".");}
+ }
+ out.push("These are rule-based checks, not a guarantee that a page is safe.");
+ return out.join("\n");
+}
+async function runScriptedAgent({tools,task,onEvent=()=>{}}){
+ const q=String(task).split("User question:").pop().toLowerCase();
+ const addr=(String(task).match(/Current page address:\s*(\S+)/)||[])[1]||"";
+ const has=re=>re.test(q);
+ let wantLinks=has(/\blinks?\b|lead|where.*(go|take)/),wantUrl=has(/address|\burl\b|safe|warning|suspicious|trust|scam|secure|fake/),wantRead=has(/read|difficult|hard|easy|simple|readab|level|understand/),wantDates=has(/deadline|date|days|due|last day|when|left/),wantForms=has(/\bform|field|sensitive|input|fill/);
+ if(!(wantLinks||wantUrl||wantRead||wantDates||wantForms)){wantUrl=wantRead=wantDates=true;}
+ const ctx={wantDates,days:{},dates:[],linkChecks:[]};
+ const queue=[];
+ if(wantUrl&&addr)queue.push({thought:"Check the page address for warning signs.",tool:"analyse_url",args:{url:addr},after:r=>{ctx.url=r;}});
+ if(wantForms)queue.push({thought:"List the labelled form fields and see which ask for sensitive information.",tool:"get_form_fields",args:{},after:r=>{ctx.forms=r;}});
+ if(wantLinks)queue.push({thought:"List the first links on the page, then check each address.",tool:"list_links",args:{max:5},after:(r,qq)=>{ctx.links=r.links;for(const l of r.links.slice(0,5))qq.push({thought:"Check the link "+l.url,tool:"analyse_url",args:{url:l.url},after:x=>ctx.linkChecks.push(x)});}});
+ if(wantRead)queue.push({thought:"Calculate how hard the page text is to read.",tool:"readability_score",args:{},after:r=>{ctx.read=r;},onError:e=>{ctx.readErr=e.message;}});
+ if(wantDates)queue.push({thought:"Find dates and deadlines written on the page.",tool:"find_dates",args:{},after:(r,qq)=>{ctx.dates=r.dates;for(const d of r.dates.filter(x=>x.parsed).slice(0,3))qq.push({thought:"Calculate the days remaining until "+d.date_text+".",tool:"days_until",args:{date:d.date_text},after:x=>{ctx.days[d.date_text]=x;}});}});
+ const messages=[{role:"system",content:"Built-in rule-based planner: no language model is used. The planner picks tools from keywords in the question.\nTools:\n"+toolSpecText(tools)},{role:"user",content:task}];
+ let turn=0;
+ while(queue.length&&turn<14){
+  const st=queue.shift();turn++;
+  onEvent({type:"thought",turn,thought:st.thought});
+  messages.push({role:"assistant",content:JSON.stringify({thought:st.thought,action:"tool",tool:st.tool,args:st.args})});
+  try{
+   const t=tools[st.tool];if(!t)throw Error("unknown tool \""+st.tool+"\".");
+   const args=validateArgs(st.tool,t.params,st.args);
+   onEvent({type:"tool_call",turn,tool:st.tool,args});
+   const result=await t.run(args);
+   const text=clip(JSON.stringify(result),3000);
+   onEvent({type:"tool_result",turn,tool:st.tool,result:text});
+   messages.push({role:"user",content:"TOOL_RESULT "+st.tool+": "+text});
+   if(st.after)st.after(result,queue);
+  }catch(e){
+   onEvent({type:"tool_error",turn,tool:st.tool,message:e.message});
+   messages.push({role:"user",content:"TOOL_ERROR "+st.tool+": "+e.message});
+   if(st.onError)st.onError(e);
+  }
+ }
+ const answer=composeBuiltinAnswer(ctx);
+ const fin=turn+1;
+ onEvent({type:"thought",turn:fin,thought:"All planned steps are done. Writing the answer from the tool results."});
+ messages.push({role:"assistant",content:JSON.stringify({thought:"All planned steps are done.",action:"final",answer})});
+ onEvent({type:"final",turn:fin,answer});
+ return {messages,final:answer,turns:fin};
+}
+
 /* ---------- Calculation tools ---------- */
 const MONTHS={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
 function parseDate(str){
@@ -139,4 +203,4 @@ function analyseUrl(url){
  return {host:u.hostname,https:u.protocol==="https:",flags,verdict:flags.length?"warning signs found":"no obvious warning signs (this does not prove the site is safe)"};
 }
 
-if(typeof module!=="undefined")module.exports={extractJson,validateArgs,toolSpecText,runAgentLoop,agentLogMarkdown,parseDate,daysUntil,findDates,readability,analyseUrl};
+if(typeof module!=="undefined")module.exports={extractJson,validateArgs,toolSpecText,runAgentLoop,runScriptedAgent,agentLogMarkdown,parseDate,daysUntil,findDates,readability,analyseUrl};
