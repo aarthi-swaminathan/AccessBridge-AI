@@ -1,0 +1,98 @@
+// v2.0 Agent tab: connects the agent loop (agentcore.js) to the page, Ollama and the UI.
+// Loaded last; shares globals from panel.js ($, tool, inject, readPage, siteInfo, activeBrowserTab, offerSitePermission, status, trace, runId, tabId).
+let agentMessages=[],agentTask="",agentModel="",agentRunId="",agentBusy=false,agentPageCache=null,agentUrl="";
+
+function readLinks(){
+ const out=[],seen=new Set();
+ for(const a of document.querySelectorAll("a[href]")){
+  if(out.length>=30)break;
+  let u;try{u=new URL(a.href);}catch(e){continue;}
+  if(!/^https?:$/.test(u.protocol))continue;
+  const clean=u.origin+u.pathname;if(seen.has(clean))continue;seen.add(clean);
+  out.push({text:(a.innerText||a.getAttribute("aria-label")||"").trim().slice(0,80),url:clean});
+ }
+ return out;
+}
+async function agentPage(){
+ if(agentPageCache)return agentPageCache;
+ const p=await inject(readPage);
+ agentPageCache={title:redact(p.title),text:redact(p.text),fields:p.fields.map(f=>({...f,label:redact(f.label).slice(0,100)}))};
+ return agentPageCache;
+}
+const T=(name,fn,summary)=>args=>tool(name,args,()=>fn(args),summary);
+const agentTools={
+ get_page_text:{description:"Returns the title and visible text of the current webpage (passwords and typed values are never read; emails and long numbers are removed).",params:{max_chars:{type:"number",required:false,description:"How many characters to return, 200-8000, default 3000."}},
+  run:T("get_page_text",async a=>{const p=await agentPage();const n=Math.min(8000,Math.max(200,a.max_chars||3000));return {title:p.title,characters_returned:Math.min(n,p.text.length),text:p.text.slice(0,n)};},r=>({characters:r.characters_returned}))},
+ get_form_fields:{description:"Lists the labelled form fields on the page with their type and whether they are required.",params:{},
+  run:T("get_form_fields",async()=>{const p=await agentPage();return {count:p.fields.length,fields:p.fields,note:p.fields.length?"":"No labelled form fields were found on this page."};},r=>({count:r.count}))},
+ list_links:{description:"Lists links on the page (link text and address without query strings).",params:{max:{type:"number",required:false,description:"Maximum links to return, 1-30, default 15."}},
+  run:T("list_links",async a=>{const n=Math.min(30,Math.max(1,a.max||15));const l=(await inject(readLinks)).slice(0,n);return {count:l.length,links:l};},r=>({count:r.count}))},
+ analyse_url:{description:"Checks a web address for warning signs: missing HTTPS, raw IP, look-alike characters, odd hyphens, risky domain endings, link shorteners. It cannot prove a site is safe.",params:{url:{type:"string",required:true,description:"Full address, e.g. https://example.com/page"}},
+  run:T("analyse_url",async a=>analyseUrl(a.url),r=>({host:r.host,flags:r.flags.length}))},
+ readability_score:{description:"Calculates how hard the page text is to read (Flesch reading ease and school grade level). English text only. Use this instead of guessing.",params:{},
+  run:T("readability_score",async()=>readability((await agentPage()).text),r=>({ease:r.flesch_reading_ease,grade:r.grade_level}))},
+ find_dates:{description:"Finds dates written in the page text (such as deadlines) with the words around them.",params:{},
+  run:T("find_dates",async()=>{const d=findDates((await agentPage()).text);return {count:d.length,dates:d,note:d.length?"":"No dates found in the visible text."};},r=>({count:r.count}))},
+ days_until:{description:"Calculates how many days remain until a date, counted from today. Use this instead of doing date arithmetic yourself.",params:{date:{type:"string",required:true,description:"Date as YYYY-MM-DD, DD/MM/YYYY (day first) or '31 March 2026'."}},
+  run:T("days_until",async a=>daysUntil(a.date),r=>({days:r.days_remaining,status:r.status}))}
+};
+
+async function agentChat(model,messages){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),300000);
+ try{
+  const r=await fetch("http://127.0.0.1:11434/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model,messages,stream:false,format:"json",think:false,options:{temperature:0.1,num_predict:800,num_ctx:8192}}),signal:controller.signal});
+  if(!r.ok)throw Error("Ollama returned HTTP "+r.status+". Check that the model name is installed ('ollama list') and the server is running.");
+  return (await r.json()).message.content;
+ }catch(e){
+  if(e.name==="AbortError")throw Error("Ollama took longer than 5 minutes. Try a smaller model or a shorter question.");
+  if(e instanceof TypeError)throw Error("Could not reach Ollama at 127.0.0.1:11434. Start it with the OLLAMA_ORIGINS command in the README, then try again.");
+  throw e;
+ }finally{clearTimeout(timer);}
+}
+
+/* ---------- Rendering ---------- */
+function stepBox(cls,title,body,open){
+ const d=document.createElement("details");d.className="step "+cls;if(open)d.open=true;
+ const s=document.createElement("summary");s.textContent=title;d.append(s);
+ if(body!=null){const p=document.createElement("pre");p.textContent=body;d.append(p);}
+ $("agentSteps").append(d);return d;
+}
+function renderAgentEvent(e){
+ if(e.type==="thought")stepBox("thought","Turn "+e.turn+" · Thought",e.thought||"(no thought given)",true);
+ else if(e.type==="tool_call")stepBox("call","Turn "+e.turn+" · Tool call: "+e.tool,JSON.stringify(e.args,null,2),true);
+ else if(e.type==="tool_result")stepBox("result","Turn "+e.turn+" · Result from "+e.tool,e.result,false);
+ else if(e.type==="tool_error")stepBox("error","Turn "+e.turn+" · Tool error: "+e.tool,e.message,true);
+ else if(e.type==="format_error")stepBox("error","Turn "+e.turn+" · Reply format error",e.message,true);
+ else if(e.type==="final"){const d=document.createElement("div");d.className="finalanswer";const h=document.createElement("strong");h.textContent="Final answer (turn "+e.turn+")";const p=document.createElement("p");p.textContent=e.answer;d.append(h,p);$("agentSteps").append(d);}
+}
+
+/* ---------- Run ---------- */
+$("agentRun").onclick=async()=>{
+ if(agentBusy||busy)return;
+ const task=$("agentTask").value.trim(),model=$("agentModel").value.trim();
+ if(!task){status("Type a question for the agent first.");return;}
+ if(!model||/cloud/i.test(model)){status("Enter an installed local Ollama model name (not a cloud model).");return;}
+ agentBusy=true;$("agentRun").disabled=true;$("agentSteps").replaceChildren();$("agentLog").disabled=true;
+ try{
+  const granted=await chrome.permissions.request({origins:["http://127.0.0.1/*"]});
+  if(!granted){status("Permission to contact the local Ollama server was not granted.");return;}
+  const site=siteInfo(await activeBrowserTab());
+  if(!site)throw Error("Open a normal HTTP/HTTPS webpage first.");
+  tabId=site.id;agentUrl=site.url;agentPageCache=null;
+  try{await inject(clearPage);}catch(e){offerSitePermission(site);throw Error("Chrome has not allowed access to "+site.hostname+". Click Allow access, then run the agent again.");}
+  trace=[];runId=crypto.randomUUID();agentRunId=runId;logDisplay();
+  const fullTask="Current page address: "+site.url.split(/[?#]/)[0]+"\nUser question: "+task;
+  agentTask=fullTask;agentModel=model;
+  status("Agent running on "+site.hostname+"…");
+  const out=await runAgentLoop({task:fullTask,maxTurns:8,tools:agentTools,onEvent:renderAgentEvent,
+   chat:(messages,turn)=>tool("llm_turn_"+turn,{model,messages_in_context:messages.length},()=>agentChat(model,messages),r=>({reply_characters:r.length}))});
+  agentMessages=out.messages;$("agentLog").disabled=false;
+  status("Agent finished in "+out.turns+" turn(s). Download the conversation log for your submission.");
+ }catch(e){if(e.messages){agentMessages=e.messages;agentRunId=runId;}status("Agent stopped: "+(e.message||e));stepBox("error","Stopped",String(e.message||e),true);if(agentMessages.length)$("agentLog").disabled=false;}
+ finally{agentBusy=false;$("agentRun").disabled=false;}
+};
+
+function download(name,text,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+$("agentLog").onclick=()=>{if(!agentMessages.length){status("Run the agent first.");return;}download("accessbridge-agent-log-"+agentRunId.slice(0,8)+".md",agentLogMarkdown({task:agentTask,model:agentModel,runId:agentRunId,messages:agentMessages}),"text/markdown");};
+$("agentLog").disabled=true;
+document.querySelectorAll("[data-example]").forEach(b=>b.onclick=()=>{$("agentTask").value=b.dataset.example;$("agentTask").focus();});

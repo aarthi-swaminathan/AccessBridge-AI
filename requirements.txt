@@ -1,5 +1,0 @@
-fastapi>=0.115,<1
-uvicorn>=0.30,<1
-# tests (FastAPI TestClient) and automation (real-extension E2E, snapshot capture, browser launcher)
-httpx>=0.27
-playwright>=1.50

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "AccessBridge AI",
+  "version": "2.0.0",
+  "description": "Agentic web accessibility assistant: a local LLM calls tools step by step to explain pages, check links and calculate dates, with a visible reasoning chain.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabs", "scripting", "sidePanel", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Open AccessBridge AI"},
+  "side_panel": {"default_path": "panel.html"}
+}

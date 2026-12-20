@@ -1,0 +1,10 @@
+﻿const assert=require("node:assert/strict");
+const {daysUntil,findDates,readability,analyseUrl,validateArgs,extractJson,runAgentLoop}=require("./agentcore.js");
+assert.equal(daysUntil("31/03/2026",new Date(2026,2,1)).days_remaining,30);
+assert.equal(findDates("Apply by 31 March 2026 or 2026-04-15").length,2);
+assert(analyseUrl("http://secure-bank-login-verify.xyz/").flags.length>=2);
+assert.throws(()=>analyseUrl("example.com"),/full web address/);
+assert.throws(()=>validateArgs("t",{s:{type:"string",required:true,description:"x"}},{}),/missing required argument/);
+assert.equal(extractJson('<think>x</think>{"a":1}').a,1);
+assert.throws(()=>readability("too short"),/at least 30/);
+(async()=>{const r=await runAgentLoop({task:"t",tools:{},chat:async()=>'{"action":"final","answer":"ok"}'});assert.equal(r.final,"ok");console.log("PASS: agent core (dates, URL checks, readability, validation, loop).");})();
