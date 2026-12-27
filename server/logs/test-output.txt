@@ -1,0 +1,138 @@
+$ cd server && python -m pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- .venv/bin/python
+rootdir: ./server
+configfile: pytest.ini
+testpaths: tests
+plugins: asyncio-1.5.0, platformdirs-4.16.0, anyio-4.16.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 96 items
+
+tests/test_contract.py::test_tool_list_contract PASSED                   [  1%]
+tests/test_contract.py::test_no_key_wrong_key_and_owner_key_are_rejected[None] PASSED [  2%]
+tests/test_contract.py::test_no_key_wrong_key_and_owner_key_are_rejected[wrong-key-wrong-key] PASSED [  3%]
+tests/test_contract.py::test_no_key_wrong_key_and_owner_key_are_rejected[owner] PASSED [  4%]
+tests/test_contract.py::test_reader_is_refused_every_write_and_nothing_changes PASSED [  5%]
+tests/test_contract.py::test_stdio_is_read_only_unless_asked PASSED      [  6%]
+tests/test_contract.py::test_delete_waits_for_the_owner PASSED           [  7%]
+tests/test_contract.py::test_denied_changed_and_expired_approvals_delete_nothing PASSED [  8%]
+tests/test_contract.py::test_crud_round_trip PASSED                      [  9%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[create_report-args0-AUDIT_NOT_FOUND] PASSED [ 10%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[read_reports-args1-REPORT_NOT_FOUND] PASSED [ 11%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[read_reports-args2-REPORT_NOT_FOUND] PASSED [ 12%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[read_reports-args3-INVALID_STATUS] PASSED [ 13%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[read_reports-args4-INVALID_ARGUMENTS] PASSED [ 14%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[update_report-args5-NOTHING_TO_UPDATE] PASSED [ 15%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[update_report-args6-INVALID_STATUS] PASSED [ 16%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[update_report-args7-INVALID_TITLE] PASSED [ 17%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[update_report-args8-INVALID_ARGUMENTS] PASSED [ 18%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[delete_report-args9-INVALID_ARGUMENTS] PASSED [ 19%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[delete_report-args10-REPORT_NOT_FOUND] PASSED [ 20%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[show_dashboard-args11-REPORT_NOT_FOUND] PASSED [ 21%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[audit_webpage-args12-INVALID_URL] PASSED [ 22%]
+tests/test_contract.py::test_every_failure_says_what_to_do_next[drop_database-args13-UNKNOWN_TOOL] PASSED [ 23%]
+tests/test_contract.py::test_duplicate_and_version_conflict PASSED       [ 25%]
+tests/test_contract.py::test_damaged_file_is_reported_and_never_overwritten[{not json] PASSED [ 26%]
+tests/test_contract.py::test_damaged_file_is_reported_and_never_overwritten[[]] PASSED [ 27%]
+tests/test_contract.py::test_damaged_file_is_reported_and_never_overwritten[{"schema": 9}] PASSED [ 28%]
+tests/test_contract.py::test_damaged_file_is_reported_and_never_overwritten[\xff\xfe\x00] PASSED [ 29%]
+tests/test_contract.py::test_damaged_file_is_reported_and_never_overwritten[{"schema":1,"next_report":1,"audits":{},"reports":{"R-1":{}},"approvals":{}}] PASSED [ 30%]
+tests/test_contract.py::test_parallel_writers_never_lose_a_report PASSED [ 31%]
+tests/test_contract.py::test_long_and_hostile_text_is_bounded_and_cleaned PASSED [ 32%]
+tests/test_contract.py::test_dashboard_is_prefab_and_neutralises_templates PASSED [ 33%]
+tests/test_contract.py::test_dashboard_link_needs_a_valid_ticket PASSED  [ 34%]
+tests/test_contract.py::test_other_websites_and_rebound_names_are_refused PASSED [ 35%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[] PASSED [ 36%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[   ] PASSED [ 37%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[example.com] PASSED [ 38%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[ftp://example.com] PASSED [ 39%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[file:///etc/passwd] PASSED [ 40%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[javascript:alert(1)] PASSED [ 41%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://] PASSED [ 42%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://[::1] PASSED [ 43%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://exa mple.com] PASSED [ 44%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://a\\b.com] PASSED [ 45%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://user:pw@example.com] PASSED [ 46%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://example.com:99999] PASSED [ 47%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://example.com:0] PASSED [ 48%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://127.0.0.1] PASSED [ 50%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://localhost:9/] PASSED [ 51%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://LOCALHOST./] PASSED [ 52%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://0.0.0.0] PASSED [ 53%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://10.0.0.1] PASSED [ 54%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://192.168.1.1] PASSED [ 55%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://172.16.0.1] PASSED [ 56%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://169.254.169.254/] PASSED [ 57%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://[::1]/] PASSED [ 58%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://[fd00::1]/] PASSED [ 59%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://[::ffff:127.0.0.1]/] PASSED [ 60%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://2130706433/] PASSED [ 61%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://0x7f.1/] PASSED [ 62%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://printer.local/] PASSED [ 63%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[http://db.internal/] PASSED [ 64%]
+tests/test_fetch_and_audit.py::test_unsafe_addresses_are_never_fetched[url28] PASSED [ 65%]
+tests/test_fetch_and_audit.py::test_public_address_rule[8.8.8.8-True] PASSED [ 66%]
+tests/test_fetch_and_audit.py::test_public_address_rule[100.64.0.1-False] PASSED [ 67%]
+tests/test_fetch_and_audit.py::test_public_address_rule[224.0.0.1-False] PASSED [ 68%]
+tests/test_fetch_and_audit.py::test_public_address_rule[2002:7f00:1::-False] PASSED [ 69%]
+tests/test_fetch_and_audit.py::test_public_address_rule[64:ff9b::a00:1-False] PASSED [ 70%]
+tests/test_fetch_and_audit.py::test_public_address_rule[::ffff:10.0.0.1-False] PASSED [ 71%]
+tests/test_fetch_and_audit.py::test_public_address_rule[2606:4700::1111-True] PASSED [ 72%]
+tests/test_fetch_and_audit.py::test_a_name_that_resolves_to_a_private_address_is_blocked PASSED [ 73%]
+tests/test_fetch_and_audit.py::test_bad_responses[/pdf-NOT_HTML] PASSED  [ 75%]
+tests/test_fetch_and_audit.py::test_bad_responses[/binary-NOT_HTML] PASSED [ 76%]
+tests/test_fetch_and_audit.py::test_bad_responses[/empty-EMPTY_PAGE] PASSED [ 77%]
+tests/test_fetch_and_audit.py::test_bad_responses[/missing-HTTP_ERROR] PASSED [ 78%]
+tests/test_fetch_and_audit.py::test_bad_responses[/loop-TOO_MANY_REDIRECTS] PASSED [ 79%]
+tests/test_fetch_and_audit.py::test_bad_responses[/to-metadata-BLOCKED_URL] PASSED [ 80%]
+tests/test_fetch_and_audit.py::test_bad_responses[/to-file-INVALID_URL] PASSED [ 81%]
+tests/test_fetch_and_audit.py::test_slow_site_times_out PASSED           [ 82%]
+tests/test_fetch_and_audit.py::test_size_limit_and_encodings PASSED      [ 83%]
+tests/test_fetch_and_audit.py::test_bad_page_finds_each_problem PASSED   [ 84%]
+tests/test_fetch_and_audit.py::test_good_page_has_no_false_alarms PASSED [ 85%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[] PASSED   [ 86%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<] PASSED  [ 87%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[plain text] PASSED [ 88%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<html><body></body></html>] PASSED [ 89%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[html4] PASSED [ 90%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<h9><h1></h1>] PASSED [ 91%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<meta name=viewport content="maximum-scale=.">] PASSED [ 92%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<div role=heading aria-level="999999999999">x</div>] PASSED [ 93%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<input id=x><label for=x></label>] PASSED [ 94%]
+tests/test_fetch_and_audit.py::test_broken_html_never_crashes[<title>\u0928\u092e\u0938\u094d\u0924\u0947</title><p>\u0939\u093f\u0928\u094d\u0926\u0940 \u092a\u093e\u0920</p>] PASSED [ 95%]
+tests/test_fetch_and_audit.py::test_pathological_pages_are_refused_quickly[html0] PASSED [ 96%]
+tests/test_fetch_and_audit.py::test_pathological_pages_are_refused_quickly[html1] PASSED [ 97%]
+tests/test_fetch_and_audit.py::test_pathological_pages_are_refused_quickly[html2] PASSED [ 98%]
+tests/test_fetch_and_audit.py::test_script_built_page_is_flagged_as_incomplete PASSED [100%]
+
+============================== 96 passed in 9.49s ==============================
+
+$ node --test server/tests/test_client.cjs
+✔ the key is only ever sent to this computer (1.713551ms)
+✔ replies are read as JSON or as an event stream (0.287424ms)
+✔ connection problems say what to do (50.893486ms)
+✔ the view ticket never reaches the model and foreign dashboard links are not opened (0.393309ms)
+✔ an approval wait reports the owner's decision, and gives up safely (22.587672ms)
+✔ arguments written beside args are accepted (2.108685ms)
+✔ a report the user did not name is never changed (0.639514ms)
+✔ nothing changes unless the user asked for a change (0.25768ms)
+✔ a claim of work that was never attempted is challenged and then corrected (0.396779ms)
+✔ a denied permission is stated even if the model says it worked (0.387496ms)
+✔ repeating a call and naming odd tools are refused without crashing (0.440156ms)
+✔ the built-in planner can audit, save and show without a model (1.015639ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 119.603158
+
+$ node test.cjs
+PASS: bilingual detection, risk rules, redaction, context, conditional tools, form hints, deduplication and manifest checks.
+$ node test-agent.cjs
+PASS: agent core (dates, URL checks, readability, validation, loop).
+PASS: built-in planner.
+$ node test-permissions.cjs
+PASS: simulated active-tab discovery, permission denial, exact-origin request, granted access, analysis and highlights.

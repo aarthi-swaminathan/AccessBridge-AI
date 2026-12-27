@@ -2,3 +2,11 @@ node_modules/
 .venv/
 *.zip
 *.mp4
+.env
+**/.env
+data/
+server/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.gguf

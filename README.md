@@ -2,6 +2,10 @@
 
 Agentic Web Accessibility Assistant · work in progress
 
+## Session 4: MCP server
+
+The agent now connects to its own MCP server: web page accessibility audits, a local report file (create, read, update, delete), and a Prefab dashboard, with read-only access and human approval for deletes. Tools, setup, tests and logs: **[server/README.md](server/README.md)**.
+
 ## Demo video
 
 [Watch the presentation and live demo on YouTube](https://youtu.be/oz-e3ujLyU0): what AccessBridge AI is, how the agent loop and its 7 tools work, a live run on the National Scholarship Portal, and where it is going next.
